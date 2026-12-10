@@ -1,6 +1,6 @@
 # Bài 4: Không tin lời "đã xong"
 
-Họ tên: ...
+Họ tên: Lê Xuân Ánh
 Lớp: ...
 
 ## Tình huống
